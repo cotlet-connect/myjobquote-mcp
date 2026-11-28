@@ -113,6 +113,64 @@ python3 myjobquote_agent.py tools     # list Cotlet.dev tools
 python3 myjobquote_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in MyJobQuote
+
+These are real jobs MyJobQuote users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in MyJobQuote account.
+
+### Choosing leads
+
+#### Can ChatGPT or Claude pick which MyJobQuote leads are worth buying?
+
+Yes. MyJobQuote prices each lead in credits and shows the price before you accept. With Cotlet, ChatGPT or Claude reads today's leads in your signed-in account, ranks them by budget, town and job type and names the 3 worth the credits. It buys nothing.
+
+Ask your agent: "Rank today's MyJobQuote leads by budget, town and job type, and tell me which 3 are worth the credits."
+
+As an API endpoint: Yes. Save the ranking as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the top leads by SMS or Slack.
+
+#### Can ChatGPT or Claude spot repeat posts of the same job in MyJobQuote?
+
+Partly. With Cotlet, your agent compares this month's leads in your MyJobQuote account by town, job type and wording and flags ones that look like the same job posted again. It only sees what each lead shows, so you decide which are repeats.
+
+Ask your agent: "Flag new MyJobQuote leads that look like the same job posted again this month."
+
+As an API endpoint: Yes. Save the repeat check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the flagged leads by email.
+
+### Bought jobs
+
+#### Can ChatGPT or Claude make me a call list of the jobs I bought in MyJobQuote?
+
+Yes. With Cotlet, your agent reads My Jobs in your signed-in MyJobQuote account and lists this week's bought jobs, oldest first, with each customer's phone and email. Cotlet does not place the calls.
+
+Ask your agent: "List the MyJobQuote jobs I bought this week with the customer's phone and email, oldest first."
+
+As an API endpoint: Yes. Save the call list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to copy the jobs into your CRM.
+
+#### Can ChatGPT or Claude dispute dud leads in MyJobQuote for me?
+
+Partly. MyJobQuote has a Disputing a job page and decides each dispute itself. With Cotlet, your agent finds bought leads where the customer never answered or the job was already done, drafts the dispute with the dates and files it in your account. Nothing changes until you say yes.
+
+Ask your agent: "Find MyJobQuote leads I bought where the customer never answered or the job was already done, and draft a dispute for each."
+
+As an API endpoint: Yes. Save the dud-lead check as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to get the leads to dispute by email.
+
+#### Can ChatGPT or Claude ask my customers for feedback in MyJobQuote?
+
+Yes. With Cotlet, your agent lists the jobs you finished this month in your MyJobQuote account and drafts a feedback request for each customer. Nothing is sent until you say yes.
+
+Ask your agent: "List MyJobQuote jobs I finished this month and draft a feedback request for each customer. Send nothing yet."
+
+As an API endpoint: Yes. Save the finished job list as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier to get the list by email.
+
+### Credits and results
+
+#### Can ChatGPT or Claude show my MyJobQuote credits against the jobs I won?
+
+Yes. MyJobQuote prices each job in credits, bought as packs on a membership or pay as you go. With Cotlet, your agent reads your credits spent and bought jobs this month and counts how many you marked completed, so you see the credits per job won.
+
+Ask your agent: "How many MyJobQuote credits did I spend this month and how many jobs did I win from them?"
+
+As an API endpoint: Yes. Save the credit total as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to add a row to Google Sheets.
+
 ## Questions from MyJobQuote users
 
 **Does MyJobQuote have an API?**
