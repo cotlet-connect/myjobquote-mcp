@@ -147,7 +147,7 @@ As an API endpoint: Yes. Save the call list as an endpoint in Cotlet and call it
 
 #### Can ChatGPT or Claude dispute dud leads in MyJobQuote for me?
 
-Partly. MyJobQuote has a Disputing a job page and decides each dispute itself. With Cotlet, your agent finds bought leads where the customer never answered or the job was already done, drafts the dispute with the dates and files it in your account. Nothing changes until you say yes.
+Yes. MyJobQuote has a Disputing a job page and decides each dispute itself. With Cotlet, an automation checks your bought leads daily in the cloud, finds those where the customer never answered or the job was done and files the dispute with the dates. Nothing is filed until you say yes to the rule once. After that it runs alone.
 
 Ask your agent: "Find MyJobQuote leads I bought where the customer never answered or the job was already done, and draft a dispute for each."
 
